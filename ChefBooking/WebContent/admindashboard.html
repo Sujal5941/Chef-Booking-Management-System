@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="ISO-8859-1">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="css/admindashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard-wrapper">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Admin Panel</h2>
+        <ul class="nav-menu sidebar-menu">
+            <li><a href="index.html"><i class="fas fa-home"></i> Back to Home</a></li>
+            <li><a href="ChefApprovalDisapproval.jsp"><i class="fas fa-file-invoice"></i> Chef Approval / Disapproval</a></li>
+            <li><a href="viewUser.jsp"><i class="fas fa-users"></i> View Users</a></li>
+            <li><a href="adminViewBookings.jsp"><i class="fas fa-calendar-alt"></i> View Bookings</a></li>
+            <li><a href="adminChefAvailability.jsp"><i class="fas fa-clock"></i> Manage Chef Availability</a></li>
+            <li><a href="registerchef.html"><i class="fas fa-user-plus"></i> Register New Chef</a></li>
+            <li><a href="deletechef.jsp"><i class="fas fa-lock"></i> Delete Chef Profile</a></li>
+            <li><a href="adminnotification.jsp"><i class="fas fa-bell"></i> Notification</a></li>
+            <li><a href="adminlogout.jsp"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <h1>Welcome to Admin Dashboard!</h1>
+        <p>This is your admin control panel where you can manage chefs, users, orders, and other application data.</p>
+
+        <div class="dashboard-card-container">
+            <a href="ChefApprovalDisapproval.jsp" class="dashboard-card-link">
+                <div class="dashboard-card">
+                    <h3>Chef Approval / Disapproval</h3>
+                    <p>Approve or disapprove chef registrations.</p>
+                </div>
+            </a>
+
+            <a href="viewUser.jsp" class="dashboard-card-link">
+                <div class="dashboard-card">
+                    <h3>View Users</h3>
+                    <p>Browse and manage registered users.</p>
+                </div>
+            </a>
+
+            <a href="deletechef.jsp" class="dashboard-card-link">
+                <div class="dashboard-card">
+                    <h3>Delete Chef Profile</h3>
+                    <p>Remove disapproved chef accounts.</p>
+                </div>
+            </a>
+
+            <a href="registerchef.html" class="dashboard-card-link">
+                <div class="dashboard-card">
+                    <h3>Register New Chef</h3>
+                    <p>Add a new chef to the system.</p>
+                </div>
+            </a>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>

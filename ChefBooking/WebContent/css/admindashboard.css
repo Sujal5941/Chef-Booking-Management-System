@@ -1,0 +1,164 @@
+@charset "UTF-8";
+
+body {
+    margin: 0;
+    font-family: 'Raleway', sans-serif;
+    background-color: #fef8f1;
+    color: #333;
+}
+
+/* Layout */
+.dashboard-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: #cc6600;
+    color: white;
+    padding: 20px;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    text-align: center;
+    border-bottom: 2px solid #fff;
+    padding-bottom: 10px;
+}
+
+.nav-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.nav-menu li {
+    margin: 12px 0;
+}
+
+.nav-menu li a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.nav-menu li a:hover {
+    background-color: #994d00;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 40px;
+    background: #fff8f0;
+}
+
+.main-content h1 {
+    font-size: 28px;
+    color: #cc6600;
+    margin-bottom: 20px;
+}
+
+/* Quick Actions box */
+.dashboard-box {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+}
+
+.dashboard-box h3 {
+    color: #994d00;
+    margin-bottom: 10px;
+}
+
+.dashboard-box ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.dashboard-box li {
+    padding: 6px 0;
+    font-size: 15px;
+}
+
+/* Dashboard Feature Cards */
+/* Dashboard Card Container */
+
+
+/* Make the entire card clickable */
+.dashboard-card-link {
+    text-decoration: none;
+    flex: 1 1 calc(50% - 20px); /* Two columns with gap */
+    min-width: 250px;
+    max-width: 48%;
+}
+
+/* Card container layout */
+.dashboard-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+    justify-content: space-between;
+}
+
+/* Make entire card clickable */
+.dashboard-card-link {
+    text-decoration: none;
+    flex: 1 1 48%;
+    min-width: 300px;
+    box-sizing: border-box;
+    margin-bottom: 50px;
+}
+
+
+/* Card style */
+.dashboard-card {
+    background-color: #fff;
+    border-left: 6px solid #cc6600;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    background-color: #fff6ea;
+}
+
+.dashboard-card h3 {
+    color: #cc6600;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.dashboard-card p {
+    color: #333;
+    font-size: 15px;
+}
+
+/* Responsive Cards */
+@media screen and (max-width: 768px) {
+    .dashboard-card-link {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}

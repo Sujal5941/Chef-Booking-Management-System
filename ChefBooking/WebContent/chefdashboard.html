@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chef Dashboard</title>
+    <link rel="stylesheet" href="css/chefdashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Chef Dashboard</h2>
+        <ul class="sidebar-menu">
+        <li><a href="index.html"><i class="fas fa-home"></i> Back to Home</a></li>
+            <li><a href="ChefProfile.jsp"><i class="fas fa-user"></i> My Profile</a></li>
+            <li><a href="chefAvailability.jsp"><i class="fas fa-clock"></i> Set Availability</a></li>
+            <li><a href="ViewBookings.jsp"><i class="fas fa-calendar-alt"></i> View Bookings</a></li>
+            <li><a href="ChefChangePassword.html"><i class="fas fa-lock"></i> Change Password</a></li>
+            <li><a href="cheflogout.jsp"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <h1>Welcome, Chef!</h1>
+        <p>Manage your schedule, view bookings, and keep your profile updated.</p>
+
+        <div class="dashboard-card-container">
+            <a href="ChefProfile.jsp" class="dashboard-card-link">
+                <div class="dashboard-card">
+                    <h3>My Profile</h3>
+                    <p>View and edit your personal profile and details.</p>
+                </div>
+            </a>
+
+            <a href="chefAvailability.jsp" class="dashboard-card-link">
+                <div class="dashboard-card">
+                    <h3>Set Availability</h3>
+                    <p>Manage your availability for bookings.</p>
+                </div>
+            </a>
+
+            <a href="ViewBookings.jsp" class="dashboard-card-link">
+                <div class="dashboard-card">
+                    <h3>View Bookings</h3>
+                    <p>See upcoming and past bookings assigned to you.</p>
+                </div>
+            </a>
+
+            <a href="ChefChangePassword.html" class="dashboard-card-link">
+                <div class="dashboard-card">
+                    <h3>Change Password</h3>
+                    <p>Secure your account by updating your password.</p>
+                </div>
+            </a>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>

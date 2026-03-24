@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Dashboard | Chef Booking</title>
+    <link rel="stylesheet" href="css/userdashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <h2>User Dashboard</h2>
+            <ul class="sidebar-menu">
+                <li><a href="index.html"><i class="fas fa-home"></i> Back to Home</a></li>
+                <li><a href="browseChef.jsp"><i class="fas fa-user-tie"></i> Browse Chefs</a></li>
+                <li><a href="bookchef.html"><i class="fas fa-calendar-check"></i> Chef Booking</a></li>
+                <li><a href="mybookings.jsp"><i class="fas fa-history"></i> My Booking</a></li>
+                <li><a href="userchangepassword.html"><i class="fas fa-lock"></i> Change Password</a></li>
+                <li><a href="userlogout.jsp"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <h1>Welcome to Your Dashboard!</h1>
+            <p>Here you can browse chefs, manage bookings, update your profile, and more.</p>
+
+            <div class="dashboard-card-container">
+                <a href="browseChef.jsp" class="dashboard-card-link">
+                    <div class="dashboard-card">
+                        <h3>Browse Chefs</h3>
+                        <p>Explore available chefs and view their profiles.</p>
+                    </div>
+                </a>
+
+                <a href="bookchef.html" class="dashboard-card-link">
+                    <div class="dashboard-card">
+                        <h3>Chef Booking</h3>
+                        <p>Book your preferred chef for an event or meal.</p>
+                    </div>
+                </a>
+
+                <a href="mybookings.jsp" class="dashboard-card-link">
+                    <div class="dashboard-card">
+                        <h3>My Bookings</h3>
+                        <p>Review your past and upcoming bookings.</p>
+                    </div>
+                </a>
+
+                <a href="userchangepassword.html" class="dashboard-card-link">
+                    <div class="dashboard-card">
+                        <h3>Change Password</h3>
+                        <p>Update your account credentials for security.</p>
+                    </div>
+                </a>
+            </div>
+
+        </main>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+/* css/browsechef.css */
+
+body {
+    margin: 0;
+    font-family: 'Raleway', sans-serif;
+    background-color: #fef8f1;
+    color: #333;
+    padding: 20px;
+}
+
+form {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+input[type="text"] {
+    padding: 8px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input[type="submit"] {
+    padding: 8px 16px;
+    background-color: #cc6600;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #994d00;
+}
+
+.chef-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.chef-table th, .chef-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.chef-table th {
+    background-color: #cc6600;
+    color: white;
+}
+
+.chef-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.chef-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+
+.back-to-dashboard {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #f4f4f4;
+    border-top: 2px solid #ccc;
+}
+
+.back-to-dashboard a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #cc6600;
+    color: white;
+    font-size: 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.back-to-dashboard a:hover {
+    background-color: #994d00;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="ISO-8859-1">
+    <title>Book a Chef</title>
+    <link rel="stylesheet" type="text/css" href="css/bookchef.css">
+</head>
+<body>
+
+<div style="margin: 10px 0 10px 10px;">
+    <a href="userdashboard.html"
+       style="display: inline-block;
+              padding: 6px 12px;
+              background-color: #cc6600;
+              color: white;
+              border-radius: 4px;
+              text-decoration: none;
+              font-weight: bold;
+              font-size: 14px;"
+       onmouseover="this.style.backgroundColor='#994d00';"
+       onmouseout="this.style.backgroundColor='#cc6600';">
+        &#8592; Back
+    </a>
+</div>
+
+<div class="container">
+    <h2>Book a Chef</h2>
+    <form action="bookChef" method="post" class="booking-form">
+        <label for="c_id">Enter Chef ID</label>
+        <input type="text" name="c_id" id="c_id" required>
+
+        <label for="eventdate">Enter Event Date</label>
+        <input type="date" name="eventdate" id="eventdate" required>
+
+        <label for="eventlocation">Enter Event Location</label>
+        <input type="text" name="eventlocation" id="eventlocation" required>
+
+        <input type="submit" value="Book Request">
+    </form>
+</div>
+
+</body>
+</html>

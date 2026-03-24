@@ -1,0 +1,82 @@
+@charset "UTF-8";
+
+body {
+    font-family: 'Raleway', sans-serif;
+    background: #fff8f0;
+    margin: 0;
+    padding: 40px 20px;
+    color: #333;
+}
+
+/* Search Form */
+form {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+form input[type="text"] {
+    padding: 10px;
+    width: 280px;
+    border: 2px solid #cc6600;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+form input[type="submit"] {
+    padding: 10px 20px;
+    background-color: #cc6600;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background-color 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+    background-color: #994d00;
+}
+
+/* Table Styling */
+.chef-table {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+.chef-table th,
+.chef-table td {
+    padding: 14px 12px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+.chef-table th {
+    background-color: #cc6600;
+    color: #fff;
+    font-weight: bold;
+}
+
+.chef-table tr:nth-child(even) {
+    background-color: #fdf2e9;
+}
+
+.chef-table tr:hover {
+    background-color: #ffe6cc;
+}
+
+/* Links */
+.chef-table a {
+    text-decoration: none;
+    color: #cc6600;
+    font-weight: bold;
+}
+
+.chef-table a:hover {
+    color: #994d00;
+    text-decoration: underline;
+}
